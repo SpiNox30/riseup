@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_hzn"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- Dashboard -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.riseup.app.ui.dashboard.DashboardFragment"
+        android:label="Tableau de bord">
+        <action
+            android:id="@+id/action_dashboard_to_alarms"
+            app:destination="@id/alarmsFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_sleep"
+            app:destination="@id/sleepTrackerFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_stats"
+            app:destination="@id/statisticsFragment" />
+    </fragment>
+
+    <!-- Routines -->
+    <fragment
+        android:id="@+id/routinesFragment"
+        android:name="com.riseup.app.ui.routines.RoutinesFragment"
+        android:label="Routines">
+        <action
+            android:id="@+id/action_routines_to_create"
+            app:destination="@id/createRoutineFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createRoutineFragment"
+        android:name="com.riseup.app.ui.routines.CreateRoutineFragment"
+        android:label="Nouvelle Routine" />
+
+    <!-- Alarms -->
+    <fragment
+        android:id="@+id/alarmsFragment"
+        android:name="com.riseup.app.ui.alarms.AlarmsFragment"
+        android:label="Alarmes" />
+
+    <!-- Sleep Tracker -->
+    <fragment
+        android:id="@+id/sleepTrackerFragment"
+        android:name="com.riseup.app.ui.sleep.SleepTrackerFragment"
+        android:label="Sommeil" />
+
+    <!-- Statistics -->
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.riseup.app.ui.stats.StatisticsFragment"
+        android:label="Statistiques" />
+
+    <!-- Profile -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.riseup.app.ui.profile.ProfileFragment"
+        android:label="Profil">
+        <action
+            android:id="@+id/action_profile_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_hzn"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Login (for logout) -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.riseup.app.LoginFragment"
+        android:label="Connexion" />
+
+</navigation>

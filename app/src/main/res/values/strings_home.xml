@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_title">Accueil</string>
+    <string name="home_premium">Voir page Premium</string>
+    <string name="home_free">Voir page Free</string>
+    <string name="home_offers">Voir les offres</string>
+</resources>

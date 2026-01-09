@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- ========== ÉCRAN DE CONNEXION ========== -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.riseup.app.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_login_to_signup"
+            app:destination="@id/signupFragment" />
+    </fragment>
+
+    <!-- ========== ÉCRAN D'INSCRIPTION ========== -->
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.riseup.app.SignUpFragment"
+        android:label="Sign Up">
+        <action
+            android:id="@+id/action_signup_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- ========== ÉCRAN D'ACCUEIL ========== -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.riseup.app.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_premium"
+            app:destination="@id/premiumFragment" />
+        <action
+            android:id="@+id/action_home_to_free"
+            app:destination="@id/freeFragment" />
+        <action
+            android:id="@+id/action_home_to_offers"
+            app:destination="@id/offersFragment" />
+    </fragment>
+
+    <!-- ========== ÉCRAN PREMIUM ========== -->
+    <fragment
+        android:id="@+id/premiumFragment"
+        android:name="com.riseup.app.PremiumFragment"
+        android:label="Premium">
+        <action
+            android:id="@+id/action_premium_to_offers"
+            app:destination="@id/offersFragment" />
+    </fragment>
+
+    <!-- ========== ÉCRAN FREE ========== -->
+    <fragment
+        android:id="@+id/freeFragment"
+        android:name="com.riseup.app.FreeFragment"
+        android:label="Free">
+        <action
+            android:id="@+id/action_free_to_offers"
+            app:destination="@id/offersFragment" />
+    </fragment>
+
+    <!-- ========== ÉCRAN DES OFFRES ========== -->
+    <fragment
+        android:id="@+id/offersFragment"
+        android:name="com.riseup.app.OffersFragment"
+        android:label="Offres" />
+
+</navigation>

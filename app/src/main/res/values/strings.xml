@@ -1,0 +1,13 @@
+<!-- res/values/strings.xml -->
+<resources>
+    <string name="app_name">RiseUp</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="login">Se connecter</string>
+    <string name="signup">S\'inscrire</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="create_account">Créer un compte</string>
+    <string name="already_have_account">Déjà un compte ?</string>
+    <string name="no_account">Pas de compte ?</string>
+</resources>

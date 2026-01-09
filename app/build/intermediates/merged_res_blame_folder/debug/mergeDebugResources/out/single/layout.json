@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_login.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/dialog_create_alarm.xml",
+        "source": "com.riseup.app-main-52:/layout/dialog_create_alarm.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_routines.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_routines.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_dashboard.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_home.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_statistics.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/activity_offers.xml",
+        "source": "com.riseup.app-main-52:/layout/activity_offers.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_insight.xml",
+        "source": "com.riseup.app-main-52:/layout/item_insight.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_sleep_tracker.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_sleep_tracker.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_hzn_mood.xml",
+        "source": "com.riseup.app-main-52:/layout/item_hzn_mood.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_hzn_community.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_hzn_community.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/activity_hzn_main.xml",
+        "source": "com.riseup.app-main-52:/layout/activity_hzn_main.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/activity_upgrade.xml",
+        "source": "com.riseup.app-main-52:/layout/activity_upgrade.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_hzn_placeholder.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_hzn_placeholder.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "com.riseup.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_routine_card.xml",
+        "source": "com.riseup.app-main-52:/layout/item_routine_card.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_create_routine.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_create_routine.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_premium.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_premium.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_signup.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_signup.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_settings.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_free.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_free.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_routine_step.xml",
+        "source": "com.riseup.app-main-52:/layout/item_routine_step.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_hzn_routine.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_hzn_routine.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_hzn_post.xml",
+        "source": "com.riseup.app-main-52:/layout/item_hzn_post.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/activity_home.xml",
+        "source": "com.riseup.app-main-52:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_routine.xml",
+        "source": "com.riseup.app-main-52:/layout/item_routine.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/item_alarm.xml",
+        "source": "com.riseup.app-main-52:/layout/item_alarm.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_alarms.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_alarms.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_offers.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_offers.xml"
+    },
+    {
+        "merged": "com.riseup.app-mergeDebugResources-49:/layout/fragment_profile.xml",
+        "source": "com.riseup.app-main-52:/layout/fragment_profile.xml"
+    }
+]

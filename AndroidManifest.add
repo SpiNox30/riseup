@@ -1,0 +1,5 @@
+<!-- AndroidManifest.xml (à coller dans <application> …) -->
+<activity
+    android:name="com.riseup.hzn.HorizonMainActivity"
+    android:theme="@style/Theme.RiseUp.Horizon"
+    android:exported="true" />

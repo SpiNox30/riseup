@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme-based colors, safe in light/dark -->
+    <color name="hzn_text_muted">?attr/colorOnSurfaceVariant</color>
+    <color name="hzn_divider">?attr/colorOutline</color>
+</resources>

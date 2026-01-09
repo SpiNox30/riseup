@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- More -->
+    <string name="hzn_more_title">Plus</string>
+    <string name="hzn_more_subtitle">Réglages &amp; outils pour tenir tes habitudes.</string>
+
+    <!-- Sleep -->
+    <string name="hzn_sleep_title">Sommeil &amp; réveil</string>
+    <string name="hzn_sleep_cta_desc">Choisis ton réveil, on te calcule les meilleurs couchers (cycles de 90 min) + rappels.</string>
+    <string name="hzn_sleep_open">Ouvrir le planner</string>
+
+    <string name="hzn_sleep_pick_wake">Choisir l’heure de réveil</string>
+    <string name="hzn_sleep_bed_suggestions">Heures de coucher conseillées</string>
+    <string name="hzn_sleep_save">Enregistrer &amp; activer les rappels</string>
+
+    <!-- Sleep runtime -->
+    <string name="hzn_sleep_desc">Ton cerveau veut un réveil propre, pas un KO technique. On te propose des couchers optimaux.</string>
+    <string name="hzn_sleep_wake_time">Réveil : %1$s</string>
+    <string name="hzn_sleep_saved">Rappels activés ✅</string>
+    <string name="hzn_sleep_error">Impossible de calculer une heure.</string>
+    <string name="hzn_sleep_need_notif_perm">Autorise les notifications pour les rappels.</string>
+
+</resources>

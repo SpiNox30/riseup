@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="offers_title">Débloquez votre plein potentiel</string>
+    <string name="free">Free</string>
+    <string name="premium">Premium</string>
+    <string name="choose_plan">Choisissez votre plan</string>
+    <string name="annual">Annuel</string>
+    <string name="monthly">Mensuel</string>
+    <string name="upgrade">Passer en Premium</string>
+    <string name="unique_purchases">Achats uniques</string>
+    <string name="addon_quotes">Pack Citations “Stoïcisme”</string>
+    <string name="addon_routine">Routine “Deep Work”</string>
+    <string name="addon_theme">Thème “Lilac”</string>
+    <string name="premium_unlocked">Premium débloqué 🎉</string>
+    <string name="billing_not_ready">Facturation non prête — réessayez</string>
+</resources>

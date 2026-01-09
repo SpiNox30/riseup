@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Notification channel -->
+    <string name="hzn_sleep_channel_name">Sommeil</string>
+    <string name="hzn_sleep_channel_desc">Rappels de coucher et de réveil (RiseUp).</string>
+
+    <!-- Bedtime notification -->
+    <string name="hzn_sleep_notif_bed_title">🛌 Heure de dormir</string>
+    <string name="hzn_sleep_notif_bed_text">Pose le tel, mode ninja. Objectif : sommeil de qualité.</string>
+
+    <!-- Wake notification -->
+    <string name="hzn_sleep_notif_wake_title">☀️ Debout !</string>
+    <string name="hzn_sleep_notif_wake_text">On se lève. Petit pas aujourd’hui = grosse diff demain.</string>
+
+</resources>

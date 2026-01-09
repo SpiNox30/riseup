@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ========== COULEURS PRINCIPALES RU ========== -->
+    <color name="ru_primary">#6C63FF</color>
+    <color name="ru_primary_dark">#5548C8</color>
+    <color name="ru_accent">#FF6B9D</color>
+    <color name="ru_rose">#FF6B9D</color>
+    
+    <!-- ========== COULEURS DE FOND ========== -->
+    <color name="ru_background">#0F0F1E</color>
+    <color name="ru_surface">#1A1A2E</color>
+    <color name="ru_surface_elevated">#252538</color>
+    <color name="ru_on_surface">#FFFFFF</color>
+    <color name="ru_card">#1E1E30</color>
+    
+    <!-- ========== COULEURS DE TEXTE ========== -->
+    <color name="ru_text">#FFFFFF</color>
+    <color name="ru_text_dim">#B0B0C3</color>
+    <color name="ru_text_tertiary">#808091</color>
+    
+    <!-- ========== COULEURS GLASS/STROKE ========== -->
+    <color name="ru_glass">#33FFFFFF</color>
+    <color name="ru_stroke">#2E2E48</color>
+    <color name="ru_stroke_light">#404056</color>
+    
+    <!-- ========== COULEURS PREMIUM/GOLD ========== -->
+    <color name="ru_gold">#FFD700</color>
+    <color name="ru_gold_gradient_start">#FFD700</color>
+    <color name="ru_gold_gradient_end">#FFA500</color>
+    
+    <!-- ========== COULEURS ROUTINES ========== -->
+    <color name="routine_morning">#FF9D6B</color>
+    <color name="routine_afternoon">#6B9DFF</color>
+    <color name="routine_evening">#9D6BFF</color>
+    <color name="routine_night">#6BFFB9</color>
+    
+    <!-- ========== COULEURS HORIZON (HZN) ========== -->
+    <color name="hzn_primary">#4ECDC4</color>
+    <color name="hzn_primary_dark">#3BA39C</color>
+    <color name="hzn_bg">#1A1A2E</color>
+    <color name="hzn_surface">#252538</color>
+    <color name="hzn_card">#252538</color>
+    <color name="hzn_text">#FFFFFF</color>
+    <color name="hzn_text_dim">#B0B0C3</color>
+    <color name="hzn_stroke">#3E3E58</color>
+    <color name="hzn_gold">#FFD700</color>
+    
+    <!-- ========== COULEURS SYSTÈME ========== -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- ========== COULEURS SÉMANTIQUES ========== -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- ========== COULEUR LAUNCHER ICON ========== -->
+    <color name="ic_launcher_background">#0F0F1E</color>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hzn_app_name">RiseUp Horizon</string>
+    <string name="hzn_home">Accueil</string>
+    <string name="hzn_routine">Routine</string>
+    <string name="hzn_community">Communauté</string>
+    <string name="hzn_more">Plus</string>
+    <string name="hzn_greeting">Bonjour, %1$s !</string>
+    <string name="hzn_subtitle">Prêt à conquérir la journée ?</string>
+    <string name="hzn_how_you_feel">Comment vous sentez-vous ?</string>
+    <string name="hzn_choose_mood">Choisissez une humeur pour commencer.</string>
+    <string name="hzn_quote_title">Citation du Jour</string>
+    <string name="hzn_post_hint">Partagez un encouragement…</string>
+    <string name="hzn_publish">Publier</string>
+</resources>

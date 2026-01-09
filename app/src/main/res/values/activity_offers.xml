@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neutralise toute ancienne version de 'activity_offers.xml' qui aurait été
+         placée par erreur dans res/values/. Après build OK, vous pouvez supprimer ce fichier. -->
+</resources>

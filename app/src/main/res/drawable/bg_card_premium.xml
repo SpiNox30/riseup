@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Card Premium avec bordure or et gradient subtil -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- Gradient de fond subtil -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/ru_card"
+                android:endColor="@color/ru_surface_elevated"
+                android:type="linear" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    
+    <!-- Bordure or -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="2dp"
+                android:color="@color/ru_gold" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+    
+</layer-list>

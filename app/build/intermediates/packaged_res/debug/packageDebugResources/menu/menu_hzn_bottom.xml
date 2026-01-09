@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@android:drawable/ic_dialog_info"
+        android:title="Accueil" />
+
+    <item
+        android:id="@+id/routinesFragment"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Routines" />
+
+    <item
+        android:id="@+id/alarmsFragment"
+        android:icon="@android:drawable/ic_lock_idle_alarm"
+        android:title="Alarmes" />
+
+    <item
+        android:id="@+id/sleepTrackerFragment"
+        android:icon="@android:drawable/ic_lock_idle_low_battery"
+        android:title="Sommeil" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profil" />
+</menu>
